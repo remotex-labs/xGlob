@@ -1,0 +1,42 @@
+{
+    "compilerOptions": {
+        "strict": true,
+        "target": "ESNext",
+        "module": "ESNext",
+        "outDir": "dist",
+        "rootDir": "src",
+        "composite": false,
+        "declaration": true,
+        "skipLibCheck": true,
+        "esModuleInterop": false,
+        "moduleDetection": "force",
+        "moduleResolution": "bundler",
+        "resolveJsonModule": true,
+        "forceConsistentCasingInFileNames": true,
+        "lib": [
+            "esnext"
+        ],
+        "types": [
+            "node"
+        ],
+        "paths": {
+            "@constants/*": [
+                "./src/constants/*"
+            ],
+            "@components/*": [
+                "./src/components/*"
+            ]
+        }
+    },
+    "include": [
+        "src/**/*.ts"
+    ],
+    "exclude": [
+        "dist",
+        "**/*.spec.ts",
+        "node_modules"
+    ],
+    "references": [
+        { "path": "./tsconfig.spec.json" }
+    ]
+}

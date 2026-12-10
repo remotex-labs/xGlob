@@ -1,0 +1,82 @@
+{
+    "name": "@remotex-labs/xglob",
+    "main": "dist/index.js",
+    "type": "module",
+    "types": "./dist/index.d.ts",
+    "module": "./dist/index.js",
+    "author": "Garefild",
+    "version": "1.0.0-local",
+    "license": "Mozilla Public License Version 2.0",
+    "description": "xGlob: Fast glob matching for any JavaScript engine, with extglobs, braces, and dotfile rules",
+    "homepage": "https://remotex-labs.github.io/xGlob/",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/remotex-labs/xGlob.git"
+    },
+    "bugs": {
+        "url": "https://github.com/remotex-labs/xGlob/issues"
+    },
+    "keywords": [
+        "glob",
+        "xglob",
+        "match",
+        "files",
+        "regexp",
+        "extglob",
+        "pattern",
+        "wildcard",
+        "minimatch",
+        "picomatch",
+        "typescript"
+    ],
+    "sideEffects": false,
+    "engines": {
+        "node": ">=22"
+    },
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "default": "./dist/index.js"
+        },
+        "./node": {
+            "types": "./dist/node.d.ts",
+            "import": "./dist/node.js",
+            "default": "./dist/node.js"
+        }
+    },
+    "files": [
+        "dist",
+        "!dist/*.tsbuildinfo",
+        "LICENSE",
+        "README.md"
+    ],
+    "scripts": {
+        "dev":              "xBuild -w",
+        "build":            "xBuild",
+        "build:clean":      "rm -rf ./dist && xBuild",
+
+        "test":             "xjet",
+
+        "lint":             "pnpm lint:md && pnpm lint:eslint && pnpm lint:typescript",
+        "lint:md":          "markdownlint \"**/*.md\" --ignore node_modules",
+        "lint:eslint":      "eslint . -c ./eslint.config.mjs",
+        "lint:typescript":  "xBuild --tc",
+
+        "docs:dev":         "vitepress dev docs",
+        "docs:build":       "vitepress build docs",
+        "docs:preview":     "vitepress preview docs"
+    },
+    "devDependencies": {
+        "eslint": "^10.16.0",
+        "vitepress": "^2.0.0-alpha.21",
+        "markdownlint-cli": "^0.50.1",
+        "typescript-eslint": "^8.74.0",
+        "eslint-plugin-tsdoc": "^0.5.4",
+        "eslint-plugin-perfectionist": "^5.14.0",
+        "@types/node": "^26.6.11",
+        "@viteplus/versions": "^3.1.1",
+        "@remotex-labs/xjet": "^1.5.6",
+        "@remotex-labs/xbuild": "^3.1.1"
+    }
+}

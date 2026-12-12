@@ -6,6 +6,7 @@
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL_2.0-brightgreen.svg)](https://opensource.org/licenses/MPL-2.0)
 [![Test CI](https://github.com/remotex-labs/xGlob/actions/workflows/ci.yml/badge.svg)](https://github.com/remotex-labs/xGlob/actions/workflows/ci.yml)
 [![Discord](https://img.shields.io/discord/1364348850696884234?logo=Discord&label=Discord)](https://discord.gg/BnEUkXJC)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/remotex-labs/xGlob)
 
 Fast glob matching for any JavaScript engine.
 
